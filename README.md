@@ -44,4 +44,6 @@
 <p>
   <a href="https://janithaillankoon.dev"><img height="28" src="https://img.shields.io/badge/Website-janithaillankoon.dev-3451C7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:ilankoonjanitha@gmail.com"><img height="28" src="https://img.shields.io/badge/Email-ilankoonjanitha@gmail.com-3451C7?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://wa.me/94779227796"><img height="28" src="https://img.shields.io/badge/WhatsApp-%2B94_77_922_7796-3451C7?style=flat-square&logo=whatsapp&logoColor=white" /></a>
+  <img height="28" src="https://img.shields.io/badge/Discord-lulla8210-3451C7?style=flat-square&logo=discord&logoColor=white" />
 </p>
