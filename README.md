@@ -8,6 +8,8 @@
 
 ---
 
+Technologies listed below represent a mixture of professional interests, practical experience, and ongoing learning. Visit my [portfolio](https://janithaillankoon.dev/) for a detailed proficiency breakdown.
+
 ### 🛠️ Tech Stack
 
 **Languages**
